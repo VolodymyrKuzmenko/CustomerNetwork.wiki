@@ -7,7 +7,7 @@ Welcome to the CustomerNetwork wiki!
 Можливість введення і трекінгу клієнтів, працівників і справ команії.
 
 Розділи системи
-* Робочий стіл
+* [Робочий стіл](https://github.com/VolodymyrKuzmenko/CustomerNetwork/wiki/user-desktop)
 * Проект
 * Задача
 * Користувач
