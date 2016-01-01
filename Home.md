@@ -1,5 +1,4 @@
-Welcome to the CustomerNetwork wiki!
-## Home
+
 ### Customer Network
 ***
 
